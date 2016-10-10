@@ -81,3 +81,19 @@ Typically, we will use a tag called `title` inside of our new `head` tag to tell
     </head>
 </html>
 ~~~~
+
+### Body
+
+You might be wondering where we put all of the actual page content. Well, that's what the `body` tag is for. The `body` tag literally contains the body of our page. All of the information and media that we want to display on our page will go inside of the `body` tag. Let's insert one:
+
+~~~~
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Website</title>
+    </head>
+    <body>
+        ...
+    </body>
+</html>
+~~~~
