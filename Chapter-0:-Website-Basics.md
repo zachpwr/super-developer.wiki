@@ -4,7 +4,8 @@ A simple website can be composed of three primary components. These components i
 
 ## Chapters:
 
-| Chapter  | Link                                                       |
-|----------|------------------------------------------------------------|
-|Chapter 1 |[HTML](https://github.com/zachpwr/super-developer/wiki/HTML)|
-|Chapter 2 |[CSS](https://github.com/zachpwr/super-developer/wiki/CSS)  |
+| Chapter  | Link                                                                   |
+|----------|------------------------------------------------------------------------|
+|Chapter 1 |[HTML](https://github.com/zachpwr/super-developer/wiki/HTML)            |
+|Chapter 2 |[CSS](https://github.com/zachpwr/super-developer/wiki/CSS)              |
+|Chapter 3 |[Javascript](https://github.com/zachpwr/super-developer/wiki/Javascript |
