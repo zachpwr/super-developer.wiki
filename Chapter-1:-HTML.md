@@ -52,3 +52,18 @@ The next tag that you should always include in your HTML document is the `html` 
    ...
 </html>
 ~~~~
+
+Cool! Now we have a place to begin building our web page.
+
+### Head
+
+Inside of our new `html` tag, we need to place a tag called `head`. The `head` tag contains information about our HTML page that is not actually displayed to the user. You can think of this as a hidden bundle of information about our page. Let's add this now:
+
+~~~~
+<!DOCTYPE html>
+<html>
+    <head>
+        ...
+    </head>
+</html>
+~~~~
