@@ -67,3 +67,17 @@ Inside of our new `html` tag, we need to place a tag called `head`. The `head` t
     </head>
 </html>
 ~~~~
+
+### Title
+
+Typically, we will use a tag called `title` inside of our new `head` tag to tell the browser what our page is called. This tag will contain the text that is displayed in the browser tab as well as on search engines like Google. Let's name our page "My First Website":
+
+~~~~
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Website</title>
+        ...
+    </head>
+</html>
+~~~~
