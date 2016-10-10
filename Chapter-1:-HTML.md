@@ -30,3 +30,25 @@ How do we tell the computer that this is a paragraph? Tags! Just place an __open
 ~~~~
 
 As you can see, we tell the computer where the start of the paragraph is by putting the `<p>` tag before our text and the `</p>` tag after our text.
+
+## HTML Structure
+
+When programming in HTML, you should use the standard HTML page structure.
+
+### Doctype
+Typically, this structure begins with the `doctype` tag. This tag tells the browser that you are using HTML. Here is what the tag looks like:
+
+`<!DOCTYPE html>`
+
+Notice that this tag is slightly odd. First, it has a `!` in front of the tag name. This will likely be the only tag that includes this symbol. Additionally, notice that the tag does not have a closing tag. Don't worry about this. The browser knows that this particular tag does not need a closing tag.
+
+### HTML
+
+The next tag that you should always include in your HTML document is the `html` tag. This tells the computer that all of your HTML code will be contained within this one tag. Therefore, your document should begin to look like this:
+
+~~~~
+<!DOCTYPE html>
+<html>
+   ...
+</html>
+~~~~
