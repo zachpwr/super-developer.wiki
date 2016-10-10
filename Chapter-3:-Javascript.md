@@ -6,3 +6,16 @@ Javascript is an interpreted programming language that allows us to add complex 
 
 ## Including Scripts
 
+Just like other pieces of information, Javascript scripts can be added to our webpages using an HTML tag. Intuitively, the tag that we will need is named `script`. This tag will allow us to house Javascript code within our HTML document.
+
+~~~~
+<script>
+    ...
+</script>
+~~~~
+
+As you can see, we can include Javascript in our code simply by placing opening and closing `script` tags to our HTML document.
+
+## How can I learn Javascript?
+
+There are tons of Javascript tutorials across the Internet. A highly recommended source for learning basic web development is [General Assembly's Dash Course](http://dash.ga.co). If you are looking for advanced Javascript learning, also try checking out [Code Academy](https://www.codecademy.com/learn/javascript).
