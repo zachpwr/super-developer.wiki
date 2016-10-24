@@ -19,3 +19,7 @@ As you can see, we can include Javascript in our code simply by placing opening 
 ## How can I learn Javascript?
 
 There are tons of Javascript tutorials across the Internet. A highly recommended source for learning basic web development is [General Assembly's Dash Course](http://dash.ga.co). If you are looking for advanced Javascript learning, also try checking out [Code Academy](https://www.codecademy.com/learn/javascript).
+
+***
+
+[Next Chapter: Project](https://github.com/zachpwr/super-developer/wiki/Chapter-4:-Project)
