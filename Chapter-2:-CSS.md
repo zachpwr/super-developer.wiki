@@ -115,4 +115,4 @@ Therefore, all elements with the class `button` will receive the styles defined 
 
 ***
 
-[Next Chapter: CSS](https://github.com/zachpwr/super-developer/wiki/Chapter-2:-CSS)
+[Next Chapter: Javascript](https://github.com/zachpwr/super-developer/wiki/Chapter-3:-Javascript)
