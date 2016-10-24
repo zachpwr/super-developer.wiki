@@ -8,7 +8,7 @@ Javascript is an interpreted programming language that allows us to add complex 
 
 Just like other pieces of information, Javascript scripts can be added to our webpages using an HTML tag. Intuitively, the tag that we will need is named `script`. This tag will allow us to house Javascript code within our HTML document.
 
-~~~~
+~~~~html
 <script>
     ...
 </script>
