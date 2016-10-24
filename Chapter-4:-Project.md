@@ -97,7 +97,7 @@ Since this is a website about ourselves, let's also add our name to the page usi
 </html>
 ~~~~
 
-Let's add a little more information about ourselves. To do this, let's add a block with a Heading 2 (`h2`) reading 'About Me' and a paragraph about us. To create a block of elements, we can use the `div` tag. This makes a generic box to group elements together.
+Let's add a little more information about ourselves. To do this, let's add a block with a Heading 2 (`h2`) reading 'About Me' and a paragraph (`p`) about us. To create a block of elements, we can use the `div` tag. This makes a generic box to group elements together.
 
 ~~~~html
 <!DOCTYPE html>
@@ -110,6 +110,7 @@ Let's add a little more information about ourselves. To do this, let's add a blo
         <h1>Glenn G. Bartle</h1>
         <div class='about-me'>
             <h2>About Me</h2>
+            <p>Blah blah blah blah blah</p>
         </div>
     </body>
 </html>
