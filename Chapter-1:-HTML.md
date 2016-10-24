@@ -18,7 +18,7 @@ Here is an example: We have a paragraph of text that we would like to place on o
 
 How do we tell the computer that this is a paragraph? Tags! Just place an __opening tag__ at the beginning of the information and a __closing tag__ at the end of the information.
 
-~~~~
+~~~~html
 <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas pretium,
     ligula laoreet porttitor dignissim, enim est ornare lacus, vel sagittis est 
@@ -46,7 +46,7 @@ Notice that this tag is slightly odd. First, it has a `!` in front of the tag na
 
 The next tag that you should always include in your HTML document is the `html` tag. This tells the computer that all of your HTML code will be contained within this one tag. Therefore, your document should begin to look like this:
 
-~~~~
+~~~~html
 <!DOCTYPE html>
 <html>
    ...
@@ -59,7 +59,7 @@ Cool! Now we have a place to begin building our web page.
 
 Inside of our new `html` tag, we need to place a tag called `head`. The `head` tag contains information about our HTML page that is not actually displayed to the user. You can think of this as a hidden bundle of information about our page. Let's add this now:
 
-~~~~
+~~~~html
 <!DOCTYPE html>
 <html>
     <head>
@@ -72,7 +72,7 @@ Inside of our new `html` tag, we need to place a tag called `head`. The `head` t
 
 Typically, we will use a tag called `title` inside of our new `head` tag to tell the browser what our page is called. This tag will contain the text that is displayed in the browser tab as well as on search engines like Google. Let's name our page "My First Website":
 
-~~~~
+~~~~html
 <!DOCTYPE html>
 <html>
     <head>
@@ -86,7 +86,7 @@ Typically, we will use a tag called `title` inside of our new `head` tag to tell
 
 You might be wondering where we put all of the actual page content. Well, that's what the `body` tag is for. The `body` tag literally contains the body of our page. All of the information and media that we want to display on our page will go inside of the `body` tag. Let's insert one:
 
-~~~~
+~~~~html
 <!DOCTYPE html>
 <html>
     <head>
