@@ -14,7 +14,7 @@ Let's style the HTML paragraph that we created in the previous section. Recall t
 
 But wait! We still need to tell the computer _how_ we would like to style the information. In order to visualize this, let's take a look at the code example below:
 
-~~~~
+~~~~css
 p {
     color: blue;
     font-size: 12px;
@@ -29,7 +29,7 @@ In this example, we are telling the computer to make all paragraph text blue and
 
 What if you want to apply a style to only one paragraph rather than all paragraphs on your webpage? This is where __classes__ and __IDs__ come in. Rather than using the _tag name_ as a selector, you can give an HTML element a specific name. In order to do this, you can use the `class` or `id` HTML attribute. Check out the below example:
 
-~~~~
+~~~~html
 <p class="about-me">
     ...
 </p>
@@ -37,7 +37,7 @@ What if you want to apply a style to only one paragraph rather than all paragrap
 
 As you can see, we added something to the opening paragraph tag in our HTML. By adding the `class` attribute, we are telling the computer that this specific paragraph has a special name (called `about-me`). To select this special name in CSS, we can do the following:
 
-~~~~
+~~~~css
 .about-me {
     ...
 }
@@ -46,14 +46,14 @@ As you can see, we added something to the opening paragraph tag in our HTML. By 
 Notice that there is a `.` in front of the class name. This is telling the computer that you are trying to select an HTML element based on a class. If you would like to use an ID, you would select the element using a `#`.
 
 HTML:
-~~~~
+~~~~html
 <p id="about-me">
     ...
 </p>
 ~~~~
 
 CSS:
-~~~~
+~~~~css
 #about-me {
     ...
 }
@@ -73,7 +73,7 @@ Now that you know how to style your HTML elements, you might be wondering how yo
 
 As you can see below, we have a basic CSS block for styling an HTML element.
 
-~~~~
+~~~~css
 .button {
     background-color: blue;
     border: 1px solid blue;
@@ -91,7 +91,7 @@ Let's analyze this block for practice:
 
 Looks good! Now we have a blue button on our website. Now, let's try to make our button fancier. When the mouse hovers over the button, the button should light up. How can we implement this behavior? Take a look at the code below to find out:
 
-~~~~
+~~~~css
 .button {
     background-color: blue;
     border: 1px solid blue;
