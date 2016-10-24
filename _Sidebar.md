@@ -1,6 +1,6 @@
 **Course Software**
 * [Atom - Code Editor](https://atom.io)
-* [GitHub](https://github.com/join)
+* [GitHub - Code Versioning](https://github.com/join)
 
 **Course Files**
 * [Super Developer Code](https://github.com/zachpwr/super-developer)
