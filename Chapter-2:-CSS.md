@@ -111,3 +111,8 @@ To figure out the answers to these questions, we need to know how CSS works. The
 The second block of code (where the selector is `.button:hover`) is defining styles for all elements with the class `button` **where the mouse is currently 'hovering'**. When you use the `:hover` selector suffix, you are telling CSS to overwrite certain styles when the mouse is hovering.
 
 Therefore, all elements with the class `button` will receive the styles defined in the first CSS block. Furthermore, all elements with the class `button` will receive all of the styles defined in the first CSS block, plus the styles defined in the second block. _Note: CSS reads your code from top to bottom. Therefore, styles defined at the top of your code can be overwritten by styles at the bottom of your code._
+
+
+***
+
+[Next Chapter: CSS](https://github.com/zachpwr/super-developer/wiki/Chapter-2:-CSS)
