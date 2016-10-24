@@ -1,6 +1,6 @@
 Now that we've explored the three foundational components of web development (HTML, CSS, and Javascript), let's put it all together and create a website! For this chapter, please make sure that you have the required software and accounts (see README.md).
 
-# Step 0
+# Step 0 - Setting Up
 First, we'll need to create a directory (folder) for our webpage. Somewhere on your computer, create a directory called `my-website`. This is where we will put our HTML file and our website files.
 
 Next, open up Atom. Go to _File > Add Project Folder..._ and select your new directory (`my-website`). Now, you should see your empty directory in Atom.
@@ -38,5 +38,61 @@ Great! Now that we have the basic structure for our HTML document, let's start d
     <head>
         
     </head>
+</html>
+~~~~
+
+Let's also add a title to our page inside of the head tag. In this example, I will be creating a personal webpage for Glenn G. Bartle. Feel free to use your own name and information. Remember to put both _opening_ and _closing_ tags:
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+    </head>
+</html>
+~~~~
+
+Now that we've taken care of the head of our document, let's start adding content to the body (the visible stuff). To start, lets add the body tag:
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+    </head>
+    <body>
+        
+    </body>
+</html>
+~~~~
+
+# Step 3 - Adding Content
+
+The next step is will be to add content to our webpage. To start, let's add our profile picture! To do this, we will need to use an `img` tag. We will use the `src` attribute to tell the computer where our image is located. One thing to note: the `img` tag is self-terminating, meaning that you can use a short-hand syntax rather than writing both an opening and closing tag. Add the following code:
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+    </head>
+    <body>
+        <img src='profile_pic.png'/>
+    </body>
+</html>
+~~~~
+
+Since this is a website about ourselves, let's also add our name to the page using a Heading 1 tag (`h1`). Add the following code:
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+    </head>
+    <body>
+        <img src='profile_pic.png'/>
+        <h1>Glenn G. Bartle</h1>
+    </body>
 </html>
 ~~~~
