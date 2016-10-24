@@ -3,7 +3,9 @@
 * [GitHub - Code Versioning](https://github.com/join)
 
 **Course Files**
-* [Super Developer Code](https://github.com/zachpwr/super-developer)
+* [Super Developer Repo](https://github.com/zachpwr/super-developer)
+* [Course Readme](https://github.com/zachpwr/super-developer/blob/master/README.md)
+* [Example Files](https://github.com/zachpwr/super-developer/tree/master/example)
 
 ***
 **Links**
