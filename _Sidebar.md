@@ -17,3 +17,4 @@
 * [Khan Academy](https://www.khanacademy.org/computing)
 * [Code Academy](http://codeacademy.com)
 * [General Assembly's Dash](http://dash.ga.co)
+* [W3Schools](http://www.w3schools.com)
