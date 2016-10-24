@@ -66,3 +66,48 @@ The answer is simple:
 __IDs__ are used when you will _only_ be selecting an individual element.
 
 __Classes__ are used when you will be selecting an entire _class_ of elements.
+
+### Can I make my CSS interactive?
+
+Now that you know how to style your HTML elements, you might be wondering how you might make your page more interactive. Perhaps you would like to create a button whose background color changes on mouseover. This is certainly something achievable with CSS. Let's take a look!
+
+As you can see below, we have a basic CSS block for styling an HTML element.
+
+~~~~
+.button {
+    background-color: blue;
+    border: 1px solid blue;
+    color: white;
+}
+~~~~
+
+Let's analyze this block for practice:
+
+| Question               | Answer                                                  |
+|------------------------|---------------------------------------------------------|
+| What are we selecting? | Elements with the class `button`                        |
+| What are we styling?   | Text color, background color, border                    |
+| How are we styling it? | White text, blue background, 1px-wide solid blue border |
+
+Looks good! Now we have a blue button on our website. Now, let's try to make our button fancier. When the mouse hovers over the button, the button should light up. How can we implement this behavior? Take a look at the code below to find out:
+
+~~~~
+.button {
+    background-color: blue;
+    border: 1px solid blue;
+    color: white;
+}
+
+.button:hover {
+    background-color: white;
+    color: blue;
+}
+~~~~
+
+You might have a couple of questions regarding this new code such as: What happened to the selector? Why does one have a border style and one does not?
+
+To figure out the answers to these questions, we need to know how CSS works. The first block of CSS code (where the selector is `.button`) is defining styles for all elements with the class `button`. This block doesn't care about the mouse, and is applying these three styles to the selected elements.
+
+The second block of code (where the selector is `.button:hover`) is defining styles for all elements with the class `button` **where the mouse is currently 'hovering'**. When you use the `:hover` selector suffix, you are telling CSS to overwrite certain styles when the mouse is hovering.
+
+Therefore, all elements with the class `button` will receive the styles defined in the first CSS block. Furthermore, all elements with the class `button` will receive all of the styles defined in the first CSS block, plus the styles defined in the second block. _Note: CSS reads your code from top to bottom. Therefore, styles defined at the top of your code can be overwritten by styles at the bottom of your code._
