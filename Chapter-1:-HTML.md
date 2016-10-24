@@ -97,3 +97,7 @@ You might be wondering where we put all of the actual page content. Well, that's
     </body>
 </html>
 ~~~~
+
+***
+
+[Next Chapter: CSS](https://github.com/zachpwr/super-developer/wiki/Chapter-2:-CSS)
