@@ -3,6 +3,8 @@ Now that we've explored the three foundational components of web development (HT
 # Step 0 - Setting Up
 First, we'll need to create a directory (folder) for our webpage. Somewhere on your computer, create a directory called `my-website`. This is where we will put our HTML file and our website files.
 
+![Screenshot](https://github.com/zachpwr/super-developer/blob/master/wiki/step0.png)
+
 Next, open up Atom. Go to _File > Add Project Folder..._ and select your new directory (`my-website`). Now, you should see your empty directory in Atom.
 
 # Step 1 - Creating the Files
@@ -116,6 +118,10 @@ Let's add a little more information about ourselves. To do this, let's add a blo
 </html>
 ~~~~
 
+This is what our webpage will look like at this point:
+
+![Preview](https://github.com/zachpwr/super-developer/blob/master/wiki/step3.png)
+
 # Step 4 - Adding Links
 
 Now that we have some information about ourselves, we want to allow our users to visit our social media accounts. To do this, we can add links to these pages.
@@ -211,4 +217,8 @@ Cool! Now, we have to tell the computer where to go when the link is clicked. To
 ~~~~
 
 Now we have a working link to Binghamton's website. Feel free to add more of these to your webpage (ex. Facebook, GitHub, Twitter, etc.)
+
+This is what our webpage will look like now:
+
+![Preview](https://github.com/zachpwr/super-developer/blob/master/wiki/step4.png)
 
