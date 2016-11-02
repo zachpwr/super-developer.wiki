@@ -115,3 +115,100 @@ Let's add a little more information about ourselves. To do this, let's add a blo
     </body>
 </html>
 ~~~~
+
+# Step 4 - Adding Links
+
+Now that we have some information about ourselves, we want to allow our users to visit our social media accounts. To do this, we can add links to these pages.
+
+Before we add these links, let's create a section to put them in. Recall that `<div>` tags can be used to organize information into invisible boxes. Therefore, we should add a `<div>` to house our links.
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+    </head>
+    <body>
+        <img src='profile_pic.png'/>
+        <h1>Glenn G. Bartle</h1>
+        <div class='about-me'>
+            <h2>About Me</h2>
+            <p>Blah blah blah blah blah</p>
+        </div>
+        <div class='my-links'></div>
+    </body>
+</html>
+~~~~
+
+_Please note that I've added the class 'my-links' to this tag._
+
+Now that we have this section, let's give it a title. Just like we did in the 'About Me' section, we can use the `<h2>` tag to title our section.
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+    </head>
+    <body>
+        <img src='profile_pic.png'/>
+        <h1>Glenn G. Bartle</h1>
+        <div class='about-me'>
+            <h2>About Me</h2>
+            <p>Blah blah blah blah blah</p>
+        </div>
+        <div class='my-links'>
+            <h2>My Links</h2>
+        </div>
+    </body>
+</html>
+~~~~
+
+It's time to add some links. In HTML, links can be created using the `<a>` tag. The text for the link can be placed inside of the opening and closing `</a>` tag. Let's create a link to the Binghamton University homepage.
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+    </head>
+    <body>
+        <img src='profile_pic.png'/>
+        <h1>Glenn G. Bartle</h1>
+        <div class='about-me'>
+            <h2>About Me</h2>
+            <p>Blah blah blah blah blah</p>
+        </div>
+        <div class='my-links'>
+            <h2>My Links</h2>
+            <a>Binghamton University</a>
+        </div>
+    </body>
+</html>
+~~~~
+
+Cool! Now, we have to tell the computer where to go when the link is clicked. To do this, we will add an _attribute_ to the `<a>` tag. The attribute we will use is called `href`. We can set the `href` equal to the URL of the website we want to navigate to. Check out the code below:
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+    </head>
+    <body>
+        <img src='profile_pic.png'/>
+        <h1>Glenn G. Bartle</h1>
+        <div class='about-me'>
+            <h2>About Me</h2>
+            <p>Blah blah blah blah blah</p>
+        </div>
+        <div class='my-links'>
+            <h2>My Links</h2>
+            <a href='http://www.binghamton.edu'>Binghamton University</a>
+        </div>
+    </body>
+</html>
+~~~~
+
+Now we have a working link to Binghamton's website. Feel free to add more of these to your webpage (ex. Facebook, GitHub, Twitter, etc.)
+
