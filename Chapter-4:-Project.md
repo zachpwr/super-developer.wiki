@@ -333,3 +333,19 @@ Now, using the CSS chapter of this wiki, we can start adding styles to the eleme
     </body>
 </html>
 ~~~~
+
+One thing you may be wondering from this code is 'How is `#dedbde` a color?'. This is a method of representing a color using hexadecimal. The actual way that this works is beyond the scope of this workshop. However, it is a concise way of representing colors.
+
+Now, our website is looking pretty cool! However, we are using the font 'Dosis' which is not widely available. To make sure that our webpage can use this font, we can use Google Fonts (a web font service) to serve this font to the user's browser. Add this line before your CSS:
+
+~~~~html
+<link href="https://fonts.googleapis.com/css?family=Dosis" rel="stylesheet">
+~~~~
+
+Now, our user will see the font 'Dosis'.
+
+Feel free to play around with fonts, colors, and layouts. There are tons of CSS properties that can be used to style your website, so do some research and make your website look great!
+
+# Step 6 - Hosting
+
+Now that we have a website, we want to make it visible to the world. We can do this _for free_ using GitHub Pages. This service allows us to make our website publicly available. To do this, head over to your GitHub dashboard and create a public repository with the name `<username>.github.io`. Replace `<username>` with your exact GitHub username.
