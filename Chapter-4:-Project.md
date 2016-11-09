@@ -222,3 +222,114 @@ This is what our webpage will look like now:
 
 ![Preview](https://github.com/zachpwr/super-developer/blob/master/wiki/step4.png)
 
+# Step 5 - Adding Style
+
+Our website is looking a little boring. Let's add some colors and fonts! To do this, we'll need to use _Cascading Style Sheets_ or _CSS_.
+
+CSS has a pretty simple syntax. In order to apply a style, you can use `key: value;` pairs. The key represents the property you are trying to set, and the value is the modifier for that property. For example, if we wanted to set the background color to blue, the key would be `background-color` and the value would be `blue`. This would give us a key-value pair of `background-color: blue;`. 
+
+Notice that we use a colon to separate the key and the value, and that we end the pair with a semicolon. This is part of the syntax.
+
+Let's start adding some styles. To do this, we first need to add a `<style>` tag to our HTML. This tag can go anywhere within our head/body tags. Let's add the style tag:
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+        <style type='text/css'>
+
+        </style>
+    </head>
+    <body>
+        <img src='profile_pic.png'/>
+        <h1>Glenn G. Bartle</h1>
+        <div class='about-me'>
+            <h2>About Me</h2>
+            <p>Blah blah blah blah blah</p>
+        </div>
+        <div class='my-links'>
+            <h2>My Links</h2>
+            <a href='http://www.binghamton.edu'>Binghamton University</a>
+        </div>
+    </body>
+</html>
+~~~~
+
+Now, using the CSS chapter of this wiki, we can start adding styles to the elements of our page.
+
+~~~~html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Glenn G. Bartle</title>
+        <style type='text/css'>
+            body {
+              background-color: #31343f;
+              font-family: 'Dosis', sans-serif;
+              text-align: center;
+              padding: 100px;
+            }
+    
+            h1 {
+              font-size: 50px;
+              color: #dedbde;
+            }
+
+            h2 {
+              font-size: 30px;
+              margin-bottom: 20px;
+            }
+
+            .profile-pic {
+              width: 150px;
+              height: 150px;
+              border-radius: 75px;
+              border: 5px solid #dedbde;
+            }
+
+            .about-me {
+              background-color: #353b45;
+              padding: 100px;
+              color: #c4c2c4;
+            }
+
+            .about-me p {
+              text-align: left;
+            }
+
+            .my-links {
+              background-color: #49515e;
+              padding: 100px;
+              color: #c4c2c4;
+            }
+
+            .my-links a {
+              color: #c4c2c4;
+              background-color: #31343f;
+              border-radius: 5px;
+              padding: 10px;
+              margin: 20px;
+              text-decoration: none;
+            }
+
+            .my-links a:hover {
+              background-color: #c4c2c4;
+              color: #31343f;
+            }
+        </style>
+    </head>
+    <body>
+        <img src='profile_pic.png'/>
+        <h1>Glenn G. Bartle</h1>
+        <div class='about-me'>
+            <h2>About Me</h2>
+            <p>Blah blah blah blah blah</p>
+        </div>
+        <div class='my-links'>
+            <h2>My Links</h2>
+            <a href='http://www.binghamton.edu'>Binghamton University</a>
+        </div>
+    </body>
+</html>
+~~~~
